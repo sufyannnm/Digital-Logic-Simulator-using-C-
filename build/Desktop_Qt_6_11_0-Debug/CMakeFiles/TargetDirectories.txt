@@ -1,0 +1,13 @@
+/home/georgin/DigitalLogicSimulator/build/Desktop_Qt_6_11_0-Debug/CMakeFiles/DigitalLogicSimulator.dir
+/home/georgin/DigitalLogicSimulator/build/Desktop_Qt_6_11_0-Debug/CMakeFiles/DigitalLogicSimulator_lupdate.dir
+/home/georgin/DigitalLogicSimulator/build/Desktop_Qt_6_11_0-Debug/CMakeFiles/update_translations.dir
+/home/georgin/DigitalLogicSimulator/build/Desktop_Qt_6_11_0-Debug/CMakeFiles/DigitalLogicSimulator_lrelease.dir
+/home/georgin/DigitalLogicSimulator/build/Desktop_Qt_6_11_0-Debug/CMakeFiles/release_translations.dir
+/home/georgin/DigitalLogicSimulator/build/Desktop_Qt_6_11_0-Debug/CMakeFiles/edit_cache.dir
+/home/georgin/DigitalLogicSimulator/build/Desktop_Qt_6_11_0-Debug/CMakeFiles/rebuild_cache.dir
+/home/georgin/DigitalLogicSimulator/build/Desktop_Qt_6_11_0-Debug/CMakeFiles/list_install_components.dir
+/home/georgin/DigitalLogicSimulator/build/Desktop_Qt_6_11_0-Debug/CMakeFiles/install.dir
+/home/georgin/DigitalLogicSimulator/build/Desktop_Qt_6_11_0-Debug/CMakeFiles/install/local.dir
+/home/georgin/DigitalLogicSimulator/build/Desktop_Qt_6_11_0-Debug/CMakeFiles/install/strip.dir
+/home/georgin/DigitalLogicSimulator/build/Desktop_Qt_6_11_0-Debug/CMakeFiles/DigitalLogicSimulator_autogen_timestamp_deps.dir
+/home/georgin/DigitalLogicSimulator/build/Desktop_Qt_6_11_0-Debug/CMakeFiles/DigitalLogicSimulator_autogen.dir

@@ -1,0 +1,115 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-bb06f39ff162c7b63773.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "DigitalLogicSimulator",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "DigitalLogicSimulator::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DigitalLogicSimulator-Debug-e3f16420b0552bc74f8e.json",
+					"name" : "DigitalLogicSimulator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DigitalLogicSimulator_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DigitalLogicSimulator_autogen-Debug-82000755e800cf2daaba.json",
+					"name" : "DigitalLogicSimulator_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DigitalLogicSimulator_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DigitalLogicSimulator_autogen_timestamp_deps-Debug-b81572cf43ac57c27fc4.json",
+					"name" : "DigitalLogicSimulator_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DigitalLogicSimulator_lrelease::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DigitalLogicSimulator_lrelease-Debug-8fc0716ed66f5bfd04af.json",
+					"name" : "DigitalLogicSimulator_lrelease",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DigitalLogicSimulator_lupdate::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DigitalLogicSimulator_lupdate-Debug-5280d617141d0a9e5b3d.json",
+					"name" : "DigitalLogicSimulator_lupdate",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "release_translations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-release_translations-Debug-a5ed1caba82a2f09f447.json",
+					"name" : "release_translations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "update_translations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-update_translations-Debug-f2d6293ef7a236cedd5b.json",
+					"name" : "update_translations",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/georgin/DigitalLogicSimulator/build/Desktop_Qt_6_11_0-Debug",
+		"source" : "/home/georgin/DigitalLogicSimulator"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

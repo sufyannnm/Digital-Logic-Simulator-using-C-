@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_DigitalLogicSimulator_FILE /home/georgin/DigitalLogicSimulator/build/Desktop_Qt_6_11_0-Debug/DigitalLogicSimulator)
+set(__QT_DEPLOY_TARGET_DigitalLogicSimulator_TYPE EXECUTABLE)
